@@ -1,0 +1,22 @@
+{
+  "name": "aero-drone-photography",
+  "version": "1.0.0",
+  "description": "AERO - Professional Drone Photography & Cinematography Studio Website",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx live-server --port=3000",
+    "dev": "npx live-server --port=3000 --open=/"
+  },
+  "keywords": [
+    "drone",
+    "photography",
+    "cinematography",
+    "dji",
+    "aerial",
+    "portfolio",
+    "website"
+  ],
+  "author": "AERO Studio",
+  "license": "MIT",
+  "devDependencies": {}
+}
